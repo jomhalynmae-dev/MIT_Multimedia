@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jom Miguel Dev | Portfolio</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    :root {
+      --light-color: #f2f2f2;      /* Background light */
+      --secondary-light: #eae4d5; /* Section highlight */
+      --accent-color: #b6b09f;    /* Accents / badges */
+      --dark-color: #000000;      /* Text / footer */
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--light-color);
+      color: var(--dark-color);
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)), url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+      color: white;
+    }
+
+    .hero-content {
+      min-height: 100vh;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .skill-badge {
+      background-color: var(--accent-color);
+      color: #000;
+      margin: 6px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background-color: var(--dark-color);
+      color: var(--light-color);
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg fixed-top" style="background-color: var(--dark-color);">
+  <div class="container">
+    <a class="navbar-brand" href="#">Jom Miguel Dev</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header>
+  <div class="container d-flex align-items-center hero-content">
+    <div>
+      <h1 class="display-4">Hi, I'm Jomhalyn Mae Miguel</h1>
+      <p class="lead">IT Instructor | Licensed Professional Teacher | Aspiring Web Developer</p>
+      <a href="#projects" class="btn btn-primary btn-lg">View My Work</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- About Me -->
+<section id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-4 text-center">
+        <img src="C:\Users\Jom\Desktop\Desktop FIles\portfolio\jom.jpg" class="img-fluid rounded-circle" alt="Profile Photo" />
+      </div>
+      <div class="col-md-8">
+        <h2>About Me</h2>
+        <p>
+          I am a licensed professional teacher and IT instructor with a background in Computer Science.
+          I am currently pursuing my Master's in Information Technology and passionate about web development,
+          system analysis, and creating meaningful digital solutions.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="otherinfo">
+    <!-- Skills -->
+  <section id="skills" style="background-color: var(--secondary-light);" >
+    <div class="container">
+      <h2 class="text-center mb-4">Technical Skills</h2>
+      <div class="text-center">
+        <span class="badge skill-badge">HTML5</span>
+        <span class="badge skill-badge">CSS3</span>
+        <span class="badge skill-badge">Bootstrap</span>
+        <span class="badge skill-badge">Java</span>
+        <span class="badge skill-badge">Python</span>
+        <span class="badge skill-badge">MySQL</span>
+        <span class="badge skill-badge">Ethical Hacking</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="text-center mb-4">Projects</h2>
+      <div class="row">
+        <article class="col-md-4">
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title">Student Evaluation System</h5>
+              <p class="card-text">A system designed to automate subject evaluation and academic records.</p>
+              <a href="#" class="btn btn-outline-primary">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-md-4">
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title">SangkAPP</h5>
+              <p class="card-text">An android mobile application that functions as a virtual nutritionist.</p>
+              <a href="#" class="btn btn-outline-primary">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-md-4">
+          <div class="card mb-4">
+            <div class="card-body">
+              <h5 class="card-title">Personal Portfolio Website</h5>
+              <p class="card-text">A responsive personal website built using HTML, CSS, and Bootstrap.</p>
+              <a href="#" class="btn btn-outline-primary">View Project</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</section>
+
+
+<!-- Contact -->
+<section id="contact" style="background-color: var(--secondary-light);">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Your Name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Your Email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4"></textarea>
+          </div>
+          <button class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="text-center">
+  <p class="mb-0">Jomhalyn Mae Miguel 2025</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
